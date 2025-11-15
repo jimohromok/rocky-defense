@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Rocky vs Data Leaks — Defense</title>
+<style>
+  :root{
+    --bg:#071428; --panel:#0b1f2c; --muted:#9fb9d6; --accent:#1f8bd6;
+    --card:#0e2430; --text:#dff4ff;
+  }
+  html,body{height:100%;margin:0;font-family:system-ui,Segoe UI,Roboto,Arial;background:linear-gradient(180deg,var(--bg),#041018);color:var(--text)}
+  .wrap{display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px;min-height:100%}
+  header{width:100%;max-width:1080px;display:flex;justify-content:space-between;align-items:center}
+  h1{font-size:1.1rem;margin:0}
+  .top-controls{display:flex;gap:8px;align-items:center}
+  button{background:var(--accent);border:none;color:white;padding:8px 10px;border-radius:8px;cursor:pointer;font-weight:600}
+  button.secondary{background:#2b4a5a}
+  .panel{background:linear-gradient(180deg,var(--panel),#072026);border-radius:12px;padding:12px;box-shadow:0 8px 30px rgba(0,0,0,0.5)}
+  .gameRow{display:flex;gap:14px;align-items:flex-start}
+  #gameWrap{background:linear-gradient(180deg,#021b27,#041018);padding:12px;border-radius:10px}
+  canvas{display:block;border-radius:8px;background:linear-gradient(180deg,#07232b,#021018);box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+  .sidebar{width:280px;display:flex;flex-direction:column;gap:10px}
+  .stat{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;background:var(--card);border-radius:8px;color:var(--muted)}
+  .towers{display:flex;flex-direction:column;gap:8px}
+  .towerBtn{display:flex;justify-content:space-between;align-items:center;padding:8px;border-radius:8px;background:#0f2d36;color:var(--text);cursor:pointer}
+  .towerBtn.disabled{opacity:0.45;cursor:not-allowed}
+  small{color:var(--muted)}
+  footer{margin-top:6px;color:var(--muted);font-size:0.85rem}
+  @media(max-width:900px){
+    .gameRow{flex-direction:column;align-items:center}
+    .sidebar{width:100%}
+    canvas{width:100%;height:auto}
+  }
+</style>
+</head>
+<body>
+<script>
+// placeholder full game JS (already in user message)
+</script>
+</body>
+</html>
